@@ -39,7 +39,7 @@ export default class Serie extends Component {
                 (<div className='container'>
                     <img src={this.state.serie.imagen} style={{width:"150px"}} alt={this.state.serie.nombre}/>
                     <h3>{this.state.serie.nombre}</h3>
-                    <p>IMBD: {this.state.serie.puntuacion}</p>
+                    <p>IMDB: {this.state.serie.puntuacion}</p>
                     <NavLink className="btn btn-primary" to={`/personajes/${this.state.serie.idSerie}`}>Personajes</NavLink>
                 </div>)
             }
